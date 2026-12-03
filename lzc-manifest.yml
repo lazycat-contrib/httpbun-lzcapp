@@ -8,5 +8,5 @@ application:
       backend: http://httpbun:80/
 services:
   httpbun:
-    # upstream: sharat87/httpbun:latest@sha256:fe93dae43242a950d0e313b94a60d130d83df6d44cf08f5ed996ff68c7270c10
-    image: registry.lazycat.cloud/czyt/sharat87/httpbun:556833f52c160dca
+    # upstream: sharat87/httpbun:latest@sha256:9e0980fa20301770994c9853a37dbbe163ae22153390f91b3293c7805065e316
+    image: registry.lazycat.cloud/czyt/sharat87/httpbun:27ca42fa4b7e0ab7
